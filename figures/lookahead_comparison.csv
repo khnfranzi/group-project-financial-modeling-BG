@@ -1,0 +1,3 @@
+,Average return p.a.,Sharpe ratio
+"Correct (shift 1), gross",0.0697805230325353,0.7665379896717173
+"With look-ahead bug, gross",0.15558463260469962,2.008961270274756

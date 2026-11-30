@@ -1,0 +1,21 @@
+,Strategy (net),Strategy (gross),Static 20% portfolio (net),S&P 500 TR
+Average return p.a.,6.6%,7.0%,8.1%,11.6%
+Volatility p.a.,7.1%,7.0%,11.3%,15.1%
+Sharpe ratio,0.71,0.77,0.58,0.66
+CAGR,6.6%,6.9%,7.8%,11.0%
+Max drawdown,-13.4%,-12.6%,-33.6%,-50.9%
+Longest time under water (months),37,37,34,52
+Alpha p.a. vs Static 20% portfolio,2.2%,2.5%,–,–
+Alpha t-stat vs Static 20% portfolio,1.91,2.24,–,–
+Beta vs Static 20% portfolio,0.43,0.43,–,–
+Tracking error vs Static 20% portfolio,8.2%,8.2%,–,–
+Information ratio vs Static 20% portfolio (formula sheet),-0.19,-0.14,–,–
+Information ratio vs Static 20% portfolio (regression),0.43,0.51,–,–
+Alpha p.a. vs S&P 500,2.7%,3.0%,–,–
+Alpha t-stat vs S&P 500,1.94,2.20,–,–
+Beta vs S&P 500,0.23,0.23,–,–
+Tracking error vs S&P 500,13.1%,13.1%,–,–
+Information ratio vs S&P 500 (formula sheet),-0.38,-0.36,–,–
+Information ratio vs S&P 500 (regression),0.44,0.50,–,–
+Average annual turnover,351.9%,–,29.3%,–
+Average equity weight,42.5%,–,60.0%,100.0%
