@@ -3,7 +3,7 @@
 Streamlit app for our 2270 Financial Modeling group assignment (Nova School of Business and Economics).
 
 **Live app:** https://mjg68wwkjkiyq5zkx9bcny.streamlit.app/  
-**Group BG:** Franziska Magdalena Kuhn, [Name], [Name], [Name], [Name]
+**Group BG:** Franziska Magdalena Kuhn, Roland Kálosi, Mattis Jonah Karkmann, Inês Pedroso Rodrigues, Charlotta Sophie Schween, Gabor Vadoc
 
 ## What the app does
 

@@ -11,8 +11,7 @@ import strategy as stg
 
 # ------------------------------------------------------------------ group details (edit here)
 GROUP = 'BG'
-MEMBERS = ['Franziska Magdalena Kuhn', '[Name]', '[Name]', '[Name]', '[Name]']
-
+MEMBERS = ['Franziska Magdalena Kuhn', 'Roland Kálosi', 'Mattis Jonah Karkmann', 'Inês Pedroso Rodrigues', 'Charlotta Sophie Schween', 'Gabor Vadoc']
 st.set_page_config(page_title='Global Trend Guard Portfolio', layout='wide')
 
 NAVY, BLUE, ORANGE, AQUA = '#12213f', '#257de0', '#f47230', '#00b894'
